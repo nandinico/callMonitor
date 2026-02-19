@@ -1,7 +1,37 @@
 body {
-    background-color: #f8f9fa;
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
 }
 
+/* Sidebar */
+.sidebar {
+    background-color: #1f2933;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    color: #cfd8dc;
+    margin-bottom: 10px;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    background-color: #374151;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+/* Main Content */
+.main-content {
+    background-color: #f5f6fa;
+}
+
+/* Cards */
 .card {
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border: none;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h6 {
+    color: #6c757d;
 }
